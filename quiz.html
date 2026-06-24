@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Quiz Assessment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>SafeCampus</h2>
+</nav>
+
+<div class="quiz-container">
+
+<h1>📝 Disaster Preparedness Quiz</h1>
+
+<h3>1. During an earthquake, what should you do?</h3>
+
+<input type="radio" name="q1" value="correct">
+Drop, Cover and Hold On
+
+<br><br>
+
+<input type="radio" name="q1">
+Use Elevator
+
+<br><br>
+
+<h3>2. Which number is used for Ambulance services in India?</h3>
+
+<input type="radio" name="q2" value="correct">
+108
+
+<br><br>
+
+<input type="radio" name="q2">
+101
+
+<br><br>
+
+<h3>3. What should be included in an emergency kit?</h3>
+
+<input type="radio" name="q3" value="correct">
+Water and First Aid Kit
+
+<br><br>
+
+<input type="radio" name="q3">
+Toys Only
+
+<br><br>
+
+<h3>4. What should you do if a fire breaks out?</h3>
+
+<input type="radio" name="q4" value="correct">
+Evacuate Safely
+
+<br><br>
+
+<input type="radio" name="q4">
+Hide Inside
+
+<br><br>
+
+<h3>5. Which disaster can cause flooding?</h3>
+
+<input type="radio" name="q5" value="correct">
+Cyclone
+
+<br><br>
+
+<input type="radio" name="q5">
+Power Cut
+
+<br><br>
+
+<button onclick="calculateScore()">
+    Submit Quiz
+</button>
+
+<h2 id="result"></h2>
+
+</div>
+
+<script>
+
+function calculateScore(){
+
+    let score = 0;
+
+    let answers =
+    document.querySelectorAll(
+    'input[value="correct"]:checked'
+    );
+
+    score = answers.length;
+
+    document.getElementById("result")
+    .innerHTML =
+    "Your Score: " + score + "/5";
+
+}
+
+</script>
+
+</body>
+</html>
